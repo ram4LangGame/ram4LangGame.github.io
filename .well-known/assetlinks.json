@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ram4langgame.spellingpops",
+      "sha256_cert_fingerprints": [
+        "C9:8C:79:73:06:39:CB:15:C5:9D:CE:FD:61:51:0A:5B:53:0E:87:B9:B8:3B:E1:5B:AA:EA:59:25:CE:11:96:64"
+      ]
+    }
+  }
+]
